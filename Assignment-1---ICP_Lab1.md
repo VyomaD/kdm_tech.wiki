@@ -1,5 +1,3 @@
-Welcome to the kdm_tech wiki!
-
 ## LAB 1
 
 ### Question: What you learned in the ICP?
