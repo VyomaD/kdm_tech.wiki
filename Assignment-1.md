@@ -41,5 +41,6 @@ I have learned about using Google Colab, Githubs, generating ssh key and adding 
 ### Question: Output file link if applicable.
 NA
 
-### Question: Video link (YouTube or any other publicly available videoplatform) .Include the video (url of your YouTube video) of all the tasks that you have performed in the wiki page.
+### Question: Video link YouTube. Include the video (url of your YouTube video) of all the tasks that you have performed in the wiki page.
+https://www.youtube.com/watch?v=57-OYS8sCOc&feature=youtu.be
 
