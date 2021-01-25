@@ -22,10 +22,15 @@ I have learned about using Google Colab, Githubs, generating ssh key and adding 
 4. Performing 3 different analysis based on my input data
 
 4.1 ANALYSIS 1: Identifying places in the text
+
 Extracting different places using GeoText and finding unique countries and cities
+
 4.2 ANALYSIS 2: Extracting time range for WorldWarI
+
 Finding all 4 digit years and plotting frequency distribution graph based on occurences of years
+
 4.3 ANALYSIS 3: Distribution of Parts-of-speech
+
 Extracting proper noun,common noun, pronuon, adverb, verb and adjective and plotting the POS Dstribution graph
 
 ### Question: Challenges that you faced.
