@@ -5,7 +5,11 @@
 I have learned about using Google Colab, Githubs, generating ssh key and adding to github account and using WIKI for lab_submissions. 
 
 ### Question: Screenshot of the GitHub repository
-
+![ss1](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab1/documentation/screenshots/Github/page1.png)
+![ss2](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab1/documentation/screenshots/Github/page2.png)
+![ss3](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab1/documentation/screenshots/Github/page3.png)
+![ss4](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab1/documentation/screenshots/Github/page%203.png)
+![ss 4](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab1/documentation/screenshots/Github/page4.png)
 
 ### Question: Screen shots of code and Data analysis tasks 
 ![ss1](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab1/documentation/screenshots/GoogleColab/page1.png)
