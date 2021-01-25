@@ -2,12 +2,12 @@ Welcome to the kdm_tech wiki!
 
 ## LAB 1
 
-Question: What you learned in the ICP?
-Description:
+### Question: What you learned in the ICP?
+### Description:
 I have learned about using Google Colab, Githubs, generating ssh key and adding to github account and using WIKI for lab_submissions. 
 
-Question: Screenshot of the GitHub repository
-Description:
+### Question: Screenshot of the GitHub repository
+### Description:
 
 
 Question: Screen shots of code and Data analysis tasks 
