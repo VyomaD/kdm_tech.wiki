@@ -20,6 +20,7 @@ I have learned about using Google Colab, Githubs, generating ssh key and adding 
 2. Mounting Google Drive from google.colab
 3. Importing data and performing sent,word tokenization
 4. Performing 3 different analysis based on my input data
+
 4.1 ANALYSIS 1: Identifying places in the text
 Extracting different places using GeoText and finding unique countries and cities
 4.2 ANALYSIS 2: Extracting time range for WorldWarI
