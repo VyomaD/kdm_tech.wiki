@@ -3,7 +3,7 @@ Description:
 I have learned about generating NLP - POS tags, lemma, NER, co-ref resolution and parsing by using python libraries such as nltk, sent_tokenizer, Spacy, neuralcoref.
 
 ## Question: Screenshot of the GitHub repository for ICP_lab 2
-[https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab2/documentation/github.png](ssgithub)
+https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab2/documentation/github.png
 
 Question: Screen shots of code and Data analysis tasks
 [https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab2/documentation/installnltk.png](installnltk)
