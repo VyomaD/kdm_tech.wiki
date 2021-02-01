@@ -1,8 +1,8 @@
-Question: What you learned in this ICP?
+## Question: What you learned in this ICP?
 Description:
 I have learned about generating NLP - POS tags, lemma, NER, co-ref resolution and parsing by using python libraries such as nltk, sent_tokenizer, Spacy, neuralcoref.
 
-Question: Screenshot of the GitHub repository for ICP_lab 2
+## Question: Screenshot of the GitHub repository for ICP_lab 2
 [https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab2/documentation/github.png](ssgithub)
 
 Question: Screen shots of code and Data analysis tasks
