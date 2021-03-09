@@ -86,60 +86,101 @@ Created VegeterianPizza class as a subclass of Pizza where any Pizza is vegeteri
 ![PizzaEntity](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab7/documentation/screenshots/17.%20PizzaEntity.png)
 
 Task 1:
+
 Report the entities : Pizza,PizzaBase
+
 Task 2:
+
 Report the predicates : hasBase, isBaseOf
+
 Task 3:
+
 Report the triplets
+
 Pizza --> hasBase --> PizzaBase 
+
 PizzaBase --> isBaseOf --> Pizza (Inverse Property) 
 
 
 ![PizzaBaseEntity](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab7/documentation/screenshots/16.PizzaBaseEntity.png)
 
 Task 1:
+
 Report the entities : PizzaBase, PizzaSauce
+
 Task 2:
+
 Report the predicates : hasSauce, isSauceOf
+
 Task 3:
+
 Report the triplets
+
 PizzaBase --> hasSauce --> PizzaSauce 
+
 PizzaSauce --> isSauceOf --> PizzaBase (Inverse Property) 
 
 
 Task 1:
+
 Report the entities : PizzaSauce, BBQSauce, MarinaraSauce, NoSauce
+
 Task 2:
+
 Report the predicates : hasA
+
 Task 3:
+
 Report the triplets
+
 PizzaSauce --> hasA --> NoSauce 
+
 PizzaSauce --> hasA --> MarinaraSauce 
+
 PizzaSauce --> hasA --> BBQSauce 
+
 
 ![CheeseToppingEntity](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab7/documentation/screenshots/18.%20CheeseToppingEntity.png)
 
 Task 1:
+
 Report the entities : MargheritaPizza, TomatoTopping
+
 Task 2:
+
 Report the predicates : hasTopping, isToppingOf
+
 Task 3:
+
 Report the triplets
+
 MargheritaPizza --> hasTopping --> TomatoTopping 
+
 TomatoTopping --> isToppingOf --> MargheritaPizza 
+
 
 ![VeggieToppingEntity](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab7/documentation/screenshots/19.%20VeggieToppingEntity.png)
 
 Task 1:
+
 Report the entities : VegetarianPizza, VeggieTopping, OliveTopping, PepperTopping
+
 Task 2:
+
 Report the predicates : hasTopping, isToppingOf, isTypeOf
+
 Task 3:
+
 Report the triplets
+
 VegetarianPizza --> hasTopping --> VeggieTopping 
+
 VeggieTopping --> isToppingOf --> VegetarianPizza 
+
 OliveTopping --> isTypeOf --> VeggieTopping
+
 PepperTopping --> isTypeOf --> VeggieTopping
+
 
 ![PizzaOntologyProperty](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab7/documentation/screenshots/20.%20PizzaOntologyProperties.png)
 
