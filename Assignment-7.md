@@ -1,4 +1,4 @@
-## Lab_7 A Protege Example - Pizza Ontology
+# Lab_7 A Protege Example - Pizza Ontology
 ## Question: What you learned in this ICP?
 Description:
 I have learnt about using Semantic Web OWL ontologies. Installed Protege on Desktop and created OWL based on Pizza Graph.
@@ -34,8 +34,11 @@ hasTopping: has inverse of "isToppingOf".
 ![hasIngredientOf](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab7/documentation/screenshots/12.%20hasIngredientInverseOf.png)
 
 #### Creating Domains and Ranges
+
 Creating property domain and ranges of hasTopping 
+
 Pizza(domain) --> hasTopping(property) --> pizzaTopping(Range)
+
 Pizza(domain) --> hasBase(property) --> PizzaBase(Range)
 
 ![DomainandRange](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab7/documentation/screenshots/6.%20PropertyDomainandRange.png)
@@ -51,10 +54,15 @@ Pizza(domain) --> hasBase(property) --> PizzaBase(Range)
 ![functionalPorpertyHasBase](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab7/documentation/screenshots/10.%20FunctionalPropertyHasbase.png)
 
 #### Specifying Extential Quantifiers for properties
+
 A pizza must have a Base:
+
 (Quantifier), hasBase(property),PizzaBase.
+
 Create subclass of Pizza --> NamedPizza --> MargheritaPizza (subclass of NamedPizza)
+
 (Quantifier), hasTopping(property),MozzarellaTopping
+
 (Quantifier), hasTopping(property),TomatoTopping
 
 ![PizzaPropertiesAndSubclasses](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab7/documentation/screenshots/7.%20PizzaPropertiesandSubclasses.png)
@@ -64,8 +72,11 @@ Create subclass of Pizza --> NamedPizza --> MargheritaPizza (subclass of NamedPi
 Created VegeterianPizza class as a subclass of Pizza where any Pizza is vegeterianif it has CheeseTopping or a VeggieTopping.
 
 (Quantifier) hasTopping, CheeseTopping
+
 (Quantifier) hasTopping, VeggieTopping
+
 (Universial) hasTopping(ChesseTopping or VeggieTopping)[unionOperator].
+
 ![UniversialQuantifiers](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab7/documentation/screenshots/15.%20UniversalQuantifiersVegetarianPizza.png)
 
 ## Based on the above created ontologies , here is the output of WebOWL Pizza Ontology
