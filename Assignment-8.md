@@ -66,7 +66,9 @@ term_diversity(domain) --> can_refer(property) --> heterogeneity(Range)
 ## List unique Subject, predicates and Objects
 
 Report the Subjects : Asians,Blacks,Whites,Latinos,Their_own_group,we, association
+
 Report the predicates : can mean, can refer, is, is largest of, is stronger for, is stronger than, is strongly associated with, use, view neighbourhoods aas, view neighbourhoods in
+
 Report the Object : addition, conjoint_experiments, desirable, different_things, disagreeing,heterogeneity,neighborhoods,where_largest,whites, more diverse than predominately black neighbourhoods
 
 
@@ -109,7 +111,9 @@ Creating Mammain Ontology
 ## List unique Subject, predicates and Objects
 
 Report Subjects:  assumption, bacterial detection, genus moritella, lps receptors, patter recognition strategies, sea bacteria, we
+
 Report Objects: bacteria, cell wall lipoply sachharide structures, common constituents of cultuarable microbiodata, deep pacific ocean, foundation, defined locally, defined globally, test of hypothesis
+
 Report Predicates : activated, assumption, be , being identified as, contained, had , determined aas, inflamatory response from, is foundation, recognize, response from, was identified, were cultivated
 
 ## FOR NEWS ARTICLE 3
@@ -141,7 +145,9 @@ creating ontolgy for required class
 
 ## List unique Subject, predicates and Objects
 Report the subjects: avaible wearable heathcare sensors, prevention , we
+
 Report the Objects: exercises, netwrk sensor, piezoelectric network sensor
+
 Report the Predicates: are, propse, requires
 
 ## Question: Challenges that you faced.
@@ -156,6 +162,14 @@ Faced the challenges defining multiple triplets based on abstract
 ![ontologyforExercise](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/39.OntologyforExercise.png)
 ![ontologyforSubject](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/40.OntologyforSubject.png)
 ![ontologyforRequiredClass](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/41.OntologyforRequriedClass.png)
+
+Web links:
+ontology 1:
+http://www.visualdataweb.de/webvowl/#file=ICP8_ontology_diversity.owl
+ontology 2:
+http://www.visualdataweb.de/webvowl/#file=ICP8_ontology_SeaBacteria.owl
+ontology 3:
+http://www.visualdataweb.de/webvowl/#file=ICP8_ontology_Exercises.owl
 
 
 ## Question: Video link YouTube. Include the video (url of your YouTube video) of all the tasks that you have performed in the wiki page.
