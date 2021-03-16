@@ -129,11 +129,17 @@ creating subclass of we
 ![sublclassWe](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/37.%20sublcassofWe.png)
 creating domain and ranges of propose
 
+
 we(domain) -->   propose(property) --> network_sensors(Range)
+
 we(domain) -->   propose(property) --> highly_anisotropic_network_composite_sensor(Range)
+
 we(domain) -->   propose(property) --> piezoelectric_network_sensor(Range)
+
 we(domain) -->   propose(property) --> structured_piezoelectric_network_sensor(Range)
+
 we(domain) -->   propose(property) --> kirigami_structured_highly_anisotropic_network_composite_sensor(Range)
+
 
 ![domainRangeofPropose](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/38.DomainandrangesofPropose.png)
 creating ontology for exercise
