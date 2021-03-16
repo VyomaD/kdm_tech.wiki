@@ -28,15 +28,27 @@ I have learnt about extracting triplets from three Abstract articles, created re
 
 ## Task 4: Creating ontologies based on three different text triples
 ## FOR NEWS ARTICLE 1
+creating objects and subjects inside entities class 
 ![creatingObjectAndSubjects](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/9.%20CreatingObjectsAndSubjectsofTriplets.png)
+creating object properties based on these subjects and objects
 ![creatingObjectProperties](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/10.%20CreatingObjectProperties.png)
-![CreatingSubclassOfAssociation](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/11.%20CreatingSubClassOfAssiociation.png)![CreatingDisjointForObject](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/12.%20CreatingDisjointforObject.png)
+Creating subclass of association using some keyword
+![CreatingSubclassOfAssociation](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/11.%20CreatingSubClassOfAssiociation.png)
+creating disjoint for objects
+![CreatingDisjointForObject](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/12.%20CreatingDisjointforObject.png)
+Creating subclass of term diversity
 ![creatingTermDiversitySubClass](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/13.%20creatingTermDiversitySubClassOf.png)
+Creating domain and ranges for their won group subclass
 ![TwomaingroupSubclass](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/14.%20TheirOwnGroupSubclassOf.png)
+creating domain and ranges of can_mean
 ![domainAndRangesCanMean](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/15.%20CreatingDomainandRangesofCan_mean.png)
+creating domain and ranges of is
 ![DomainRangeForIS](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/16.%20domainandRangesforIS.png)
+creating domain and ranges of largestof
 ![domainRangeOflargestOf](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/17.%20DomainandRangesofLArgestAs.png)
+creating ontology of diversity
 ![OntologyofDiversity](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/18.%20CreatingOntologyOfDiversity.png)
+creating domain and ranges for term diversity
 ![DomainRangeforTermDiversity](https://github.com/VyomaD/kdm_tech/blob/main/ICP_lab8/documentation/screenshots/19.%20DomainRangeforTermDiversity.png)
 
 ## FOR NEWS ARTICLE 2
