@@ -1,7 +1,9 @@
 # Lab_10 Sentiment Analysis
 ## Question: What you learned in this ICP?
 Description:
-
+I have learnt about evaluating different parameters based on training dataset. 
+Higher the number of training percentage value , more test accuracy data we get from it.
+All the hyperparameters works diffrently and generates diffrent test accuracy data. 
 
 ## Question: Screenshot of the GitHub repository for ICP_lab 10
 ![GitHubRepo](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/githubRepo.png)
