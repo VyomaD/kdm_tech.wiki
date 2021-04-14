@@ -4,7 +4,7 @@ Description:
 
 
 ## Question: Screenshot of the GitHub repository for ICP_lab 10
-![GitHubRepo](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/githubRepo.png)
+![GitHubRepo](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/githubRepo.png)
 
 ## Question: ICP description what was the task you were performing.
 Assignment 10 Running Source Code
