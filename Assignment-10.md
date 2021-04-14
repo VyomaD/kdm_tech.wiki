@@ -9,41 +9,41 @@ Description:
 ## Question: ICP description what was the task you were performing.
 Assignment 10 Running Source Code
 1. Import all the libraries
-![ImportLibraries](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/1.%20ImportLibraries.png)
+![ImportLibraries](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/1.%20ImportLibraries.png)
 2. Download the datasets
-![DownloadDatasets](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/2.%20download%20Dataset.png)
+![DownloadDatasets](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/2.%20download%20Dataset.png)
 3. Read the Dataframe from CSV
-![ReadDataframe](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/3.%20readDatafrom%20CSV.png)
+![ReadDataframe](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/3.%20readDatafrom%20CSV.png)
 4. Drop Columns
-![DropColumns](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/4.%20dropColumns.png)
+![DropColumns](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/4.%20dropColumns.png)
 5. Calcuate the Polarity
-![CalculatePolarity](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/5.%20calculatePolarity.png)
+![CalculatePolarity](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/5.%20calculatePolarity.png)
 6. Plot the Rating Graph
-![PlotRatingGraph](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/6.%20plotRatingGraph.png)
+![PlotRatingGraph](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/6.%20plotRatingGraph.png)
 7. Count the values of Polarity
-![PolarityCount](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/7.%20PolarityCount.png)
+![PolarityCount](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/7.%20PolarityCount.png)
 8. Data Preprocessing
-![DataPreprocessing](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/8.%20Dataprocessing.png)
+![DataPreprocessing](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/8.%20Dataprocessing.png)
 9. Sample Dataset Datframe
-![SampleDataset](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/9.%20sampleDatasetDF.png)
+![SampleDataset](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/9.%20sampleDatasetDF.png)
 10. Text Preprocessing
-![TextPreprocessing](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/10.%20textpreprocessing.png)
+![TextPreprocessing](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/10.%20textpreprocessing.png)
 12. Visualize the Review Data
-![VisualizeReview](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/11.%20visulaizereview.png)
+![VisualizeReview](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/11.%20visulaizereview.png)
 13. Hot Encoding
-![hotEncoding](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/12.%20hotEncoding.png)
+![hotEncoding](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/12.%20hotEncoding.png)
 14. Train Test Split Model
-![trainTestSplit](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/13.%20traintestslpit.png)
+![trainTestSplit](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/13.%20traintestslpit.png)
 15. Vectorization
-![Vectorization](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/14.%20vectorization.png)
+![Vectorization](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/14.%20vectorization.png)
 16. Frequency values prediction
-![frequency](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/15.%20frequency.png)
+![frequency](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/15.%20frequency.png)
 17. Training Model
-![traningModel](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/16.%20build%20the%20model.png)
+![traningModel](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/16.%20build%20the%20model.png)
 18. Fit and Evaluate the Model
-![fitAndEvaluate](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/16.%20fitandEvaluate.png)
+![fitAndEvaluate](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/16.%20fitandEvaluate.png)
 19. Model Prediction
-![ModelPrediction](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots/17.%20modelPrediction.png)
+![ModelPrediction](https://github.com/VyomaD/kdm_tech/blob/main/ICP_Lab10/documentation/screenshots1/17.%20modelPrediction.png)
 
 
 ## Task 1 : Change the train/test ratio and compare your findings with original train/test split (70/30). Explain why you are observing these changes (if any).
