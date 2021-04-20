@@ -152,3 +152,4 @@ I have observed that CNN Cifar10 Dataset is complex. Due to the complexity the a
 No challenges Faced during this ICP
 
 ## Question: Video link YouTube. Include the video (url of your YouTube video) of all the tasks that you have performed in the wiki page.
+https://www.youtube.com/watch?v=Y56O7ulDxBc
