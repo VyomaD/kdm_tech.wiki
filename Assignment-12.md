@@ -27,13 +27,18 @@ Description:
 ![importTeslaDataset](https://github.com/VyomaD/kdm_tech/blob/main/ICP_12/documention/screenshots/12.%20importTeslaData.png)
 
 2. The next step is to split the data into training and test sets to avoid overfitting and to be able to investigate the generalization ability of our model.
+
 The target value to be predicted is going to be the “Close” stock price value.
+
 Normalization is a good idea before model fitting, since this will boost the performance.
+
 Input features with time lag of 1 day (lag 1):
 
 ![DatasetScaling](https://github.com/VyomaD/kdm_tech/blob/main/ICP_12/documention/screenshots/13.%20datasetScaling.png)
 
-3. We will build the LSTM with 50 neurons and 4 hidden layers. Finally, we will assign 1 neuron in the output layer for predicting the normalized stock price. And I have used Adam stochastic gradient descent optimizer.
+3. We will build the LSTM with 50 neurons and 4 hidden layers. Finally, we will assign 1 neuron in the output layer for predicting the normalized stock price. 
+
+And I have used Adam stochastic gradient descent optimizer.
 
 ![BuildingModel](https://github.com/VyomaD/kdm_tech/blob/main/ICP_12/documention/screenshots/14.%20buildingModel.png)
 
