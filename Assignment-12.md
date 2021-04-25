@@ -1,7 +1,7 @@
 # Assignment Lab_12
 ## Question: What you learned in this ICP?
 Description:
-
+I have learnt about texxt generator using LSTM model and also worked on TESLA Stock Price model
 
 ## Question: Screenshot of the GitHub repository for ICP_lab 12
 ![GithubRepo](https://github.com/VyomaD/kdm_tech/blob/main/ICP_12/documention/screenshots/githubAssign12.png)
